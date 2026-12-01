@@ -5,6 +5,19 @@ modelos de Machine Learning e comparar com uma rede neural de Deep Learning.
 Ate agora o projeto carrega e apresenta os dados e separa treino e teste;
 nenhum modelo foi treinado ainda.
 
+## Status
+
+| Etapa | Situacao |
+|---|---|
+| Download e apresentacao dos dados (`explore_data.py`) | Pronto; testes de validacao dos dados |
+| Separacao treino/teste estratificada (`split_data.py`) | Pronto, com testes |
+| Exploracao do treino e pipelines com scikit-learn | Proximo passo |
+| Baseline, regressao logistica e random forest | Nao iniciado |
+| Avaliacao (precision, recall, PR-AUC, ROC-AUC) | Nao iniciado |
+| Rede neural e comparacao final | Nao iniciado |
+
+Ainda nao ha resultados nem metricas de modelo para mostrar. Elas entram
+aqui quando a avaliacao no conjunto de teste for feita.
 ## Problema
 
 Prever se um cliente ficara inadimplente no proximo mes usando informacoes
@@ -70,3 +83,9 @@ Execute o script e responda:
 
 Antes de avancar para modelos, entenda essas respostas e consulte a
 documentacao das variaveis na pagina da UCI.
+
+## Autor
+
+**Pedro Braga de Lima** · [GitHub](https://github.com/Blima-P) ·
+[LinkedIn](https://www.linkedin.com/in/pedrobragadelima/) ·
+[Portfolio](https://blima-p.github.io/Portfolio/)
